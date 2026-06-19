@@ -1,0 +1,1936 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A heartfelt Father's Day tribute from a son to his father - celebrating love, memories, and gratitude.">
+    <meta name="theme-color" content="#1e3a5f">
+    <title>Happy Father's Day ❤️ - A Tribute to My Dad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #1e3a5f;
+            --secondary-blue: #2c5282;
+            --gold: #d4a853;
+            --gold-light: #e8c87a;
+            --white: #ffffff;
+            --cream: #faf8f5;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .hero-emoji,
+            .footer-heart,
+            .message-emoji,
+            .music-control.playing {
+                animation: none;
+            }
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 5%;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            padding: 0.8rem 5%;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:focus {
+            outline: 2px solid var(--gold);
+            outline-offset: 4px;
+            border-radius: 4px;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-blue);
+        }
+
+        .mobile-menu-btn:focus {
+            outline: 2px solid var(--gold);
+            outline-offset: 4px;
+            border-radius: 4px;
+        }
+
+        /* Hero Section */
+        #home {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 80px 5% 40px;
+        }
+
+        #home::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(212, 168, 83, 0.1) 0%, transparent 70%);
+            animation: float 15s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(-30px, 30px); }
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            z-index: 1;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            text-align: left;
+            color: var(--white);
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-emoji {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--white) 0%, var(--gold-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards 0.3s;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            font-weight: 300;
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards 0.6s;
+            line-height: 1.6;
+        }
+
+        .hero-decoration {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), transparent);
+            margin: 0 0 2rem 0;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards 0.9s;
+        }
+
+        .hero-button {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+            color: var(--primary-blue);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 168, 83, 0.4);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards 1.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .hero-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 168, 83, 0.5);
+        }
+
+        .hero-button:focus {
+            outline: 3px solid var(--white);
+            outline-offset: 4px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .surprise-button {
+            background: linear-gradient(135deg, #e53e3e 0%, #fc8181 100%);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(229, 62, 62, 0.4);
+        }
+
+        .surprise-button:hover {
+            box-shadow: 0 8px 25px rgba(229, 62, 62, 0.5);
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transform: translateX(50px);
+            animation: fadeInRight 1s ease forwards 0.5s;
+        }
+
+        .hero-image svg {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.3));
+        }
+
+        @keyframes fadeInRight {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--white);
+            font-size: 2rem;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(10px); }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 120px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section:not(:first-child) {
+            margin-top: 0;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: var(--primary-blue);
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            font-weight: 700;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--gold);
+            margin: 1rem auto 0;
+        }
+
+        /* Memories Section */
+        #memories {
+            background-color: var(--white);
+        }
+
+        .memories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .memory-card {
+            background: var(--cream);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(50px);
+            contain: layout style paint;
+            will-change: opacity, transform;
+        }
+
+        .memory-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .memory-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .memory-card:hover .memory-icon {
+            transform: scale(1.1);
+            transition: transform 0.3s ease;
+        }
+
+        .memory-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .memory-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .memory-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        /* Gratitude Section */
+        #gratitude {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+        }
+
+        .gratitude-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .gratitude-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: scale(0.9);
+            contain: layout style paint;
+            will-change: opacity, transform;
+        }
+
+        .gratitude-card.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .gratitude-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .gratitude-card:hover .gratitude-number {
+            transform: scale(1.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gratitude-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .gratitude-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .gratitude-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Promises Section */
+        #promises {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        #promises .section-title {
+            color: var(--white);
+        }
+
+        .timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            padding-left: 3rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 1rem;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, var(--gold) 0%, var(--gold-light) 100%);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: all 0.6s ease;
+            contain: layout style paint;
+            will-change: opacity, transform;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .timeline-item:nth-child(even) {
+            transform: translateX(30px);
+        }
+
+        .timeline-item:nth-child(even).visible {
+            transform: translateX(0);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -2.6rem;
+            top: 0.5rem;
+            width: 1.2rem;
+            height: 1.2rem;
+            background: var(--gold);
+            border-radius: 50%;
+            border: 3px solid var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(212, 168, 83, 0.3);
+            z-index: 1;
+        }
+
+        .timeline-content {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(212, 168, 83, 0.3);
+            transition: all 0.4s ease;
+        }
+
+        .timeline-item:hover .timeline-content {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .timeline-item:hover .timeline-dot {
+            transform: scale(1.2);
+            transition: transform 0.3s ease;
+        }
+
+        .timeline-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .timeline-item:hover .timeline-icon {
+            transform: scale(1.1);
+        }
+
+        .timeline-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--gold-light);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .timeline-description {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Gallery Section */
+        #gallery {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--white) 50%, #fff0f5 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .gallery-subtitle {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-top: 1rem;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .gallery-hearts-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .gallery-heart {
+            position: absolute;
+            font-size: 1.5rem;
+            opacity: 0.3;
+            animation: floatHeart 8s ease-in-out infinite;
+        }
+
+        .gallery-masonry {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .gallery-item {
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 1;
+            transform: translateY(0);
+            contain: layout style paint;
+            will-change: opacity, transform;
+        }
+
+        .gallery-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gallery-item:nth-child(1) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(2) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(3) { animation-delay: 0.3s; }
+        .gallery-item:nth-child(4) { animation-delay: 0.4s; }
+        .gallery-item:nth-child(5) { animation-delay: 0.5s; }
+
+        .gallery-image-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            aspect-ratio: 3/4;
+            box-shadow: 0 15px 40px rgba(30, 58, 95, 0.15);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 3px solid transparent;
+        }
+
+        .gallery-item:hover .gallery-image-wrapper {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(30, 58, 95, 0.25);
+            border-color: var(--gold);
+        }
+
+        .gallery-item:hover .gallery-image-wrapper::after {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: -3px;
+            right: -3px;
+            bottom: -3px;
+            background: linear-gradient(45deg, var(--gold), var(--gold-light), #e8c4b8, var(--gold));
+            border-radius: 22px;
+            z-index: -1;
+            animation: glowBorder 2s linear infinite;
+        }
+
+        @keyframes glowBorder {
+            0% { opacity: 0.5; }
+            50% { opacity: 1; }
+            100% { opacity: 0.5; }
+        }
+
+        .gallery-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover .gallery-image-wrapper img {
+            transform: scale(1.15);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(30, 58, 95, 0.85) 0%, rgba(212, 168, 83, 0.75) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-icon {
+            font-size: 3rem;
+            color: var(--white);
+            transform: scale(0.5) rotate(-15deg);
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+        }
+
+        .gallery-item:hover .gallery-icon {
+            transform: scale(1) rotate(0deg);
+        }
+
+        .gallery-item:focus {
+            outline: 3px solid var(--gold);
+            outline-offset: 4px;
+            border-radius: 20px;
+        }
+
+        .gallery-caption {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: var(--primary-blue);
+            text-align: center;
+            margin-top: 1.2rem;
+            font-weight: 600;
+            line-height: 1.4;
+            transition: color 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-caption {
+            color: var(--gold);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            animation: lightboxIn 0.3s ease;
+        }
+
+        @keyframes lightboxIn {
+            from {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: var(--white);
+            border: none;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-blue);
+            transition: all 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: rotate(90deg);
+        }
+
+        .lightbox-close:focus {
+            outline: 2px solid var(--white);
+            outline-offset: 4px;
+        }
+
+        .lightbox-caption {
+            text-align: center;
+            color: var(--white);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+        }
+
+        /* Surprise Modal */
+        .surprise-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 3000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .surprise-modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .surprise-modal-content {
+            position: relative;
+            max-width: 600px;
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 3px solid var(--gold);
+            animation: modalIn 0.5s ease;
+            text-align: center;
+        }
+
+        @keyframes modalIn {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .surprise-close {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            background: var(--gold);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--white);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 168, 83, 0.4);
+        }
+
+        .surprise-close:hover {
+            background: #e53e3e;
+            transform: rotate(90deg);
+        }
+
+        .surprise-close:focus {
+            outline: 2px solid var(--white);
+            outline-offset: 4px;
+        }
+
+        .hearts-container {
+            position: relative;
+            height: 150px;
+            margin-bottom: 2rem;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 2rem;
+            animation: floatHeart 3s ease-in-out infinite;
+        }
+
+        .heart-1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .heart-2 { top: 20%; left: 80%; animation-delay: 0.5s; }
+        .heart-3 { top: 50%; left: 5%; animation-delay: 1s; }
+        .heart-4 { top: 60%; left: 90%; animation-delay: 1.5s; }
+        .heart-5 { top: 30%; left: 50%; animation-delay: 2s; }
+        .heart-6 { top: 70%; left: 30%; animation-delay: 2.5s; }
+        .heart-7 { top: 40%; left: 70%; animation-delay: 0.3s; }
+        .heart-8 { top: 80%; left: 60%; animation-delay: 0.8s; }
+
+        @keyframes floatHeart {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translateY(-20px) scale(1.2);
+                opacity: 1;
+            }
+        }
+
+        .surprise-message {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(212, 168, 83, 0.3);
+        }
+
+        .surprise-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            line-height: 2;
+            color: var(--white);
+            margin: 0;
+        }
+
+        /* Music Player */
+        .music-player {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1000;
+        }
+
+        .music-control {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+            border: 3px solid var(--white);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .music-control:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .music-control:focus {
+            outline: 3px solid var(--white);
+            outline-offset: 4px;
+        }
+
+        .music-control.playing {
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 4px 20px rgba(212, 168, 83, 0.3);
+            }
+            50% {
+                box-shadow: 0 4px 30px rgba(212, 168, 83, 0.6);
+            }
+        }
+
+        .music-icon {
+            font-size: 1.8rem;
+        }
+
+        /* Confetti Effect */
+        .confetti-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5000;
+            overflow: hidden;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            opacity: 0;
+            animation: confettiFall 5s ease-in forwards;
+        }
+
+        @keyframes confettiFall {
+            0% {
+                opacity: 1;
+                transform: translateY(-100vh) rotate(0deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(720deg);
+            }
+        }
+
+        /* Things I Learned Section */
+        #learned {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+        }
+
+        .learned-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .learned-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            border: 2px solid transparent;
+            contain: layout style paint;
+            will-change: opacity, transform;
+        }
+
+        .learned-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .learned-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            border-color: var(--gold);
+        }
+
+        .learned-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            transition: transform 0.4s ease;
+        }
+
+        .learned-card:hover .learned-icon {
+            transform: scale(1.2);
+        }
+
+        .learned-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .learned-description {
+            color: var(--text-light);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        /* Message Section */
+        #message {
+            background-color: var(--white);
+            padding: 100px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .message-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 2px solid var(--gold);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+            contain: layout style paint;
+            will-change: opacity, transform;
+        }
+
+        .message-content.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .message-emoji {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        .message-text {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            line-height: 1.9;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        .message-signature {
+            font-size: 1.2rem;
+            color: var(--gold);
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 5%;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-message {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+            font-weight: 400;
+        }
+
+        .footer-heart {
+            font-size: 2rem;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        .footer-signature {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-dedication {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-style: italic;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-container {
+                gap: 2rem;
+            }
+
+            .hero-image svg {
+                max-width: 350px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                text-align: center;
+                transform: translateY(-150%);
+                transition: transform 0.3s ease;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+            }
+
+            .nav-links a {
+                padding: 0.75rem 1rem;
+                min-height: 44px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                min-width: 44px;
+                min-height: 44px;
+            }
+
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-decoration {
+                margin: 0 auto 2rem;
+            }
+
+            .hero-emoji {
+                font-size: 3rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero-button {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .hero-image {
+                transform: translateY(30px);
+                animation: fadeInUp 1s ease forwards 0.7s;
+            }
+
+            .hero-image svg {
+                max-width: 300px;
+            }
+
+            section {
+                padding: 60px 5%;
+            }
+
+            .memories-grid,
+            .gratitude-container,
+            .learned-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-masonry {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 1.5rem;
+            }
+
+            .gallery-image-wrapper {
+                aspect-ratio: 4/5;
+            }
+
+            .timeline {
+                padding-left: 2rem;
+            }
+
+            .timeline-dot {
+                left: -2.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-logo {
+                font-size: 1.2rem;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .memory-card,
+            .gratitude-card,
+            .learned-card {
+                padding: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .music-player {
+                bottom: 1rem;
+                right: 1rem;
+            }
+
+            .music-control {
+                width: 50px;
+                height: 50px;
+            }
+
+            .music-icon {
+                font-size: 1.5rem;
+            }
+
+            .gallery-masonry {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .gallery-image-wrapper {
+                aspect-ratio: 3/4;
+            }
+
+            .gallery-caption {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Happy Father's Day</div>
+            <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#memories">Memories</a></li>
+                <li><a href="#gratitude">Gratitude</a></li>
+                <li><a href="#promises">Promises</a></li>
+                <li><a href="#learned">Lessons</a></li>
+                <li><a href="#message">Message</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-emoji">❤️</div>
+                <h1 class="hero-title">Happy Father's Day Dad ❤️</h1>
+                <p class="hero-subtitle">Thank You For Every Sacrifice And Every Lesson</p>
+                <div class="hero-decoration"></div>
+                <div class="hero-buttons">
+                    <button class="hero-button" onclick="scrollToMessage()">My Message To Dad</button>
+                    <button class="hero-button surprise-button" onclick="openSurpriseModal()">Open My Surprise Message</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background circle -->
+                    <circle cx="200" cy="200" r="180" fill="rgba(255,255,255,0.1)"/>
+                    
+                    <!-- Father figure -->
+                    <g transform="translate(120, 80)">
+                        <!-- Body -->
+                        <ellipse cx="80" cy="180" rx="50" ry="70" fill="#2c5282"/>
+                        <!-- Head -->
+                        <circle cx="80" cy="80" r="40" fill="#e8c87a"/>
+                        <!-- Face details -->
+                        <circle cx="70" cy="75" r="5" fill="#1e3a5f"/>
+                        <circle cx="90" cy="75" r="5" fill="#1e3a5f"/>
+                        <path d="M 70 95 Q 80 105 90 95" stroke="#1e3a5f" stroke-width="3" fill="none"/>
+                        <!-- Hair -->
+                        <path d="M 45 60 Q 50 40 80 35 Q 110 40 115 60" fill="#4a5568"/>
+                        <!-- Arms -->
+                        <rect x="20" y="140" width="25" height="60" rx="10" fill="#2c5282"/>
+                        <rect x="115" y="140" width="25" height="60" rx="10" fill="#2c5282"/>
+                    </g>
+                    
+                    <!-- Child figure -->
+                    <g transform="translate(200, 180) scale(0.7)">
+                        <!-- Body -->
+                        <ellipse cx="80" cy="180" rx="40" ry="55" fill="#d4a853"/>
+                        <!-- Head -->
+                        <circle cx="80" cy="90" r="35" fill="#e8c87a"/>
+                        <!-- Face details -->
+                        <circle cx="70" cy="85" r="4" fill="#1e3a5f"/>
+                        <circle cx="90" cy="85" r="4" fill="#1e3a5f"/>
+                        <path d="M 70 105 Q 80 115 90 105" stroke="#1e3a5f" stroke-width="3" fill="none"/>
+                        <!-- Hair -->
+                        <path d="M 50 70 Q 55 55 80 50 Q 105 55 110 70" fill="#4a5568"/>
+                        <!-- Arms reaching up -->
+                        <rect x="25" y="130" width="20" height="50" rx="8" fill="#d4a853" transform="rotate(-30 35 155)"/>
+                        <rect x="115" y="130" width="20" height="50" rx="8" fill="#d4a853" transform="rotate(30 125 155)"/>
+                    </g>
+                    
+                    <!-- Heart between them -->
+                    <path d="M 200 160 C 200 150 190 140 180 140 C 165 140 160 155 160 165 C 160 180 200 200 200 200 C 200 200 240 180 240 165 C 240 155 235 140 220 140 C 210 140 200 150 200 160" fill="#e53e3e" opacity="0.9">
+                        <animate attributeName="opacity" values="0.9;1;0.9" dur="1.5s" repeatCount="indefinite"/>
+                    </path>
+                </svg>
+            </div>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memories">
+        <h2 class="section-title">Cherished Memories</h2>
+        <div class="memories-grid">
+            <div class="memory-card">
+                <div class="memory-icon">🎣</div>
+                <h3>Fishing Adventures</h3>
+                <p>Those early mornings by the lake, teaching me patience and the joy of quiet moments together. Every catch was a celebration, but the time spent was the real prize.</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">⚾</div>
+                <h3>Backyard Games</h3>
+                <p>Countless hours playing catch in the backyard. You never let me quit, even when I wanted to. You taught me that practice makes perfect and giving up is never an option.</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">📚</div>
+                <h3>Bedtime Stories</h3>
+                <p>The magical worlds you created with your voice at bedtime. Those stories sparked my imagination and taught me that anything is possible if you believe in yourself.</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🚗</div>
+                <h3>Driving Lessons</h3>
+                <p>Your patience (and occasional grip on the dashboard) while teaching me to drive. You gave me confidence and independence, always trusting me to learn from my mistakes.</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🏠</div>
+                <h3>Building Together</h3>
+                <p>From treehouses to science projects, you were always there to guide my hands. You showed me that with effort and creativity, I could build anything I imagined.</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🌟</div>
+                <h3>Life Lessons</h3>
+                <p>Every conversation was a lesson disguised as casual talk. Your wisdom shaped my values, your strength inspired my courage, and your love gave me my foundation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gratitude Section -->
+    <section id="gratitude">
+        <h2 class="section-title">Forever Grateful</h2>
+        <div class="gratitude-container">
+            <div class="gratitude-card">
+                <div class="gratitude-number">01</div>
+                <h3>For Your Unconditional Love</h3>
+                <p>Through every triumph and failure, your love has remained constant. It's the anchor that keeps me grounded and the wind that lifts me up.</p>
+            </div>
+            <div class="gratitude-card">
+                <div class="gratitude-number">02</div>
+                <h3>For Your Endless Patience</h3>
+                <p>You've answered a million questions, listened to countless stories, and waited through my stubborn moments with grace and understanding.</p>
+            </div>
+            <div class="gratitude-card">
+                <div class="gratitude-number">03</div>
+                <h3>For Your Silent Sacrifices</h3>
+                <p>The early mornings, the late nights, the missed opportunities—all given willingly so I could have better ones. I see you, and I appreciate you.</p>
+            </div>
+            <div class="gratitude-card">
+                <div class="gratitude-number">04</div>
+                <h3>For Your Belief in Me</h3>
+                <p>When I couldn't believe in myself, you believed enough for both of us. Your faith gave me the courage to dream and the strength to pursue those dreams.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promises Section -->
+    <section id="promises">
+        <h2 class="section-title">My Promises To Dad</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">📚</div>
+                    <h3 class="timeline-title">Complete My Education</h3>
+                    <p class="timeline-description">I will complete my education with dedication and excellence.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">💼</div>
+                    <h3 class="timeline-title">Become Successful</h3>
+                    <p class="timeline-description">I will become successful through hard work and perseverance.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">👨‍👩‍👧‍👦</div>
+                    <h3 class="timeline-title">Support My Family</h3>
+                    <p class="timeline-description">I will support my family just as you have always supported me.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">⚖️</div>
+                    <h3 class="timeline-title">Respect Your Values</h3>
+                    <p class="timeline-description">I will always respect your values and uphold them in my life.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">🏆</div>
+                    <h3 class="timeline-title">Make You Proud</h3>
+                    <p class="timeline-description">I will make you proud in everything I do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message">
+        <div class="message-content">
+            <div class="message-emoji">💝</div>
+            <p class="message-text">
+                Dear Dad,<br><br>
+                Thank you for every sacrifice, every lesson, and every moment of support.<br>
+                Your hard work, love, and guidance have shaped my life.<br>
+                I promise to work hard, achieve my dreams, and always make you proud.<br><br>
+                Happy Father's Day ❤️
+            </p>
+        </div>
+    </section>
+
+    <!-- Things I Learned Section -->
+    <section id="learned">
+        <h2 class="section-title">Things I Learned From My Dad</h2>
+        <div class="learned-grid">
+            <div class="learned-card">
+                <div class="learned-icon">💪</div>
+                <h3 class="learned-title">Hard Work</h3>
+                <p class="learned-description">Success comes from dedication and persistence. Every achievement requires effort and commitment.</p>
+            </div>
+            <div class="learned-card">
+                <div class="learned-icon">⚖️</div>
+                <h3 class="learned-title">Honesty</h3>
+                <p class="learned-description">Integrity is the foundation of character. Always speak the truth, even when it's difficult.</p>
+            </div>
+            <div class="learned-card">
+                <div class="learned-icon">🎯</div>
+                <h3 class="learned-title">Discipline</h3>
+                <p class="learned-description">Self-control and consistency are the keys to reaching your goals and maintaining success.</p>
+            </div>
+            <div class="learned-card">
+                <div class="learned-icon">💝</div>
+                <h3 class="learned-title">Kindness</h3>
+                <p class="learned-description">Treat others with compassion and respect. Small acts of kindness can change lives.</p>
+            </div>
+            <div class="learned-card">
+                <div class="learned-icon">🤝</div>
+                <h3 class="learned-title">Responsibility</h3>
+                <p class="learned-description">Own your actions and decisions. Being accountable builds trust and character.</p>
+            </div>
+            <div class="learned-card">
+                <div class="learned-icon">🚀</div>
+                <h3 class="learned-title">Never Giving Up</h3>
+                <p class="learned-description">Resilience in the face of challenges. Every setback is an opportunity to grow stronger.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="gallery-header">
+            <h2 class="section-title">Our Precious Family Memories ❤️</h2>
+            <p class="gallery-subtitle">Every picture tells a story of love, sacrifice, support, and happiness.</p>
+        </div>
+        <div class="gallery-hearts-container" id="gallery-hearts"></div>
+        <div class="gallery-masonry">
+            <div class="gallery-item" onclick="openLightbox('images/mom_dad.jpeg', 'My Loving Parents ❤️')">
+                <div class="gallery-image-wrapper">
+                    <img src="images/mom_dad.jpeg" alt="My Loving Parents" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-caption">My Loving Parents ❤️</div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/mom_dad_.jpeg', 'Together Through Every Journey')">
+                <div class="gallery-image-wrapper">
+                    <img src="images/mom_dad_.jpeg" alt="Together Through Every Journey" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-caption">Together Through Every Journey</div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/mom__dad.jpeg', 'My Inspiration Every Day')">
+                <div class="gallery-image-wrapper">
+                    <img src="images/mom__dad.jpeg" alt="My Inspiration Every Day" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-caption">My Inspiration Every Day</div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/mom_dad__.jpeg', 'A Lifetime of Love and Sacrifice')">
+                <div class="gallery-image-wrapper">
+                    <img src="images/mom_dad__.jpeg" alt="A Lifetime of Love and Sacrifice" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-caption">A Lifetime of Love and Sacrifice</div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/mom_manvith.jpeg', 'Beautiful Family Memories')">
+                <div class="gallery-image-wrapper">
+                    <img src="images/mom_manvith.jpeg" alt="Beautiful Family Memories" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">❤️</span>
+                    </div>
+                </div>
+                <div class="gallery-caption">Beautiful Family Memories</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close lightbox">&times;</button>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Surprise Modal -->
+    <div id="surprise-modal" class="surprise-modal">
+        <div class="surprise-modal-content">
+            <button class="surprise-close" onclick="closeSurpriseModal()" aria-label="Close surprise modal">&times;</button>
+            <div class="hearts-container">
+                <div class="heart heart-1">❤️</div>
+                <div class="heart heart-2">❤️</div>
+                <div class="heart heart-3">❤️</div>
+                <div class="heart heart-4">❤️</div>
+                <div class="heart heart-5">❤️</div>
+                <div class="heart heart-6">❤️</div>
+                <div class="heart heart-7">❤️</div>
+                <div class="heart heart-8">❤️</div>
+            </div>
+            <div class="surprise-message">
+                <p class="surprise-text">
+                    Dad, you are my hero, my teacher, and my biggest supporter.<br>
+                    Thank you for every sacrifice you made for me.<br>
+                    I love you and I will always be grateful for everything you have done.<br>
+                    Happy Father's Day ❤️
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <audio id="bg-music" loop>
+            <!-- Replace 'your-music-file.mp3' with your actual audio file path -->
+            <source src="your-music-file.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <button class="music-control" onclick="toggleMusic()" id="music-btn" aria-label="Play background music" aria-pressed="false">
+            <span class="music-icon" aria-hidden="true">🎵</span>
+        </button>
+    </div>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container" class="confetti-container"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-message">
+                Thank you for being my first hero, my strongest support, and my greatest inspiration. 
+                Your love has shaped who I am, and your guidance lights my path forward. 
+                Today and every day, I celebrate you.
+            </p>
+            <div class="footer-heart">❤️</div>
+            <div class="footer-signature">
+                Made with ❤️ by Anji and Siddu Brothers
+            </div>
+            <div class="footer-dedication">
+                Dedicated to the world's best Dad and our loving family.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.memory-card, .gratitude-card, .timeline-item, .gallery-item, .message-content, .learned-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                const navHeight = document.getElementById('navbar').offsetHeight;
+                const targetPosition = target.offsetTop - navHeight;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Scroll to message function
+        function scrollToMessage() {
+            const messageSection = document.getElementById('message');
+            const navHeight = document.getElementById('navbar').offsetHeight;
+            const targetPosition = messageSection.offsetTop - navHeight;
+            
+            window.scrollTo({
+                top: targetPosition,
+                behavior: 'smooth'
+            });
+        }
+
+        // Lightbox functions
+        function openLightbox(imageSrc, caption) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            
+            lightboxImage.src = imageSrc;
+            lightboxCaption.textContent = caption;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close lightbox on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+                closeSurpriseModal();
+            }
+        });
+
+        // Surprise modal functions
+        function openSurpriseModal() {
+            const modal = document.getElementById('surprise-modal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeSurpriseModal() {
+            const modal = document.getElementById('surprise-modal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Music player functions
+        function toggleMusic() {
+            const audio = document.getElementById('bg-music');
+            const btn = document.getElementById('music-btn');
+            const icon = btn.querySelector('.music-icon');
+
+            if (audio.paused) {
+                audio.play();
+                btn.classList.add('playing');
+                icon.textContent = '⏸️';
+            } else {
+                audio.pause();
+                btn.classList.remove('playing');
+                icon.textContent = '🎵';
+            }
+        }
+
+        // Confetti celebration effect
+        function createConfetti() {
+            const container = document.getElementById('confetti-container');
+            const colors = ['#1e3a5f', '#2c5282', '#d4a853', '#e8c87a', '#ffffff'];
+            const particleCount = 50; // Performance optimized: limited particles
+
+            for (let i = 0; i < particleCount; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                
+                // Random properties
+                const left = Math.random() * 100;
+                const delay = Math.random() * 2;
+                const duration = 4 + Math.random() * 2;
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                const size = 8 + Math.random() * 8;
+                
+                confetti.style.left = left + '%';
+                confetti.style.animationDelay = delay + 's';
+                confetti.style.animationDuration = duration + 's';
+                confetti.style.backgroundColor = color;
+                confetti.style.width = size + 'px';
+                confetti.style.height = size + 'px';
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                
+                container.appendChild(confetti);
+            }
+
+            // Clean up after 5 seconds
+            setTimeout(() => {
+                container.innerHTML = '';
+            }, 5000);
+        }
+
+        // Trigger confetti on page load
+        window.addEventListener('load', createConfetti);
+
+        // Create floating hearts in gallery background
+        function createGalleryHearts() {
+            const container = document.getElementById('gallery-hearts');
+            if (!container) return;
+            
+            const heartCount = 15;
+            const colors = ['#e53e3e', '#fc8181', '#d4a853', '#e8c87a', '#ffb6c1'];
+            
+            for (let i = 0; i < heartCount; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'gallery-heart';
+                heart.textContent = '❤️';
+                
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const delay = Math.random() * 5;
+                const duration = 8 + Math.random() * 4;
+                const size = 1 + Math.random() * 1.5;
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                
+                heart.style.left = left + '%';
+                heart.style.top = top + '%';
+                heart.style.animationDelay = delay + 's';
+                heart.style.animationDuration = duration + 's';
+                heart.style.fontSize = size + 'rem';
+                heart.style.color = color;
+                
+                container.appendChild(heart);
+            }
+        }
+
+        // Create gallery hearts when gallery section is visible
+        const galleryObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    createGalleryHearts();
+                    galleryObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        const gallerySection = document.getElementById('gallery');
+        if (gallerySection) {
+            galleryObserver.observe(gallerySection);
+        }
+    </script>
+</body>
+</html>
